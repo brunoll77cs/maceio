@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça as praias de Maceió: paisagens, contexto local, dicas para planejar a visita e avaliações de visitantes.">
+    <meta name="theme-color" content="#102d35">
+
+    <title>Praias de Maceió | Portal Turístico</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/praia.css">
+</head>
+
+<body>
+    <header class="beach-header">
+        <div class="beach-shell beach-nav">
+            <a class="beach-brand" href="index.html" aria-label="Portal Turístico de Maceió, página inicial">
+                MACEIÓ<span>.</span>
+                <small>PORTAL TURÍSTICO</small>
+            </a>
+            <a class="beach-back-link" href="index.html#praias">
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                Todas as praias
+            </a>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="beach-hero" aria-labelledby="beach-title">
+            <img class="beach-hero-image" id="beach-image" src="assets/praias/ponta-verde.jpg" alt="">
+            <div class="beach-hero-shade"></div>
+            <div class="beach-shell beach-hero-content">
+                <span class="beach-eyebrow" id="beach-category">MACEIÓ · ALAGOAS</span>
+                <h1 id="beach-title">Descubra a praia</h1>
+                <p id="beach-summary"></p>
+                <div class="beach-hero-actions">
+                    <a class="beach-button beach-button-gold" id="maps-link" href="#" target="_blank" rel="noopener noreferrer">
+                        Como chegar
+                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                    <a class="beach-button beach-button-outline" href="#sobre-a-praia">
+                        Conheça o lugar
+                        <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <a class="beach-photo-credit" id="photo-credit" href="#" target="_blank" rel="noopener noreferrer">
+                    Crédito da fotografia
+                </a>
+            </div>
+        </section>
+
+        <section class="beach-facts" aria-label="Destaques da praia">
+            <div class="beach-shell beach-fact-grid">
+                <article class="beach-fact">
+                    <span class="beach-fact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+                    <div><span class="beach-fact-label">LOCALIZAÇÃO</span><strong id="beach-neighborhood"></strong></div>
+                </article>
+                <article class="beach-fact">
+                    <span class="beach-fact-icon"><i class="fa-solid fa-water" aria-hidden="true"></i></span>
+                    <div><span class="beach-fact-label">DESTAQUE</span><strong id="beach-highlight"></strong></div>
+                </article>
+                <article class="beach-fact">
+                    <span class="beach-fact-icon"><i class="fa-regular fa-compass" aria-hidden="true"></i></span>
+                    <div><span class="beach-fact-label">PERFIL</span><strong id="beach-profile"></strong></div>
+                </article>
+            </div>
+        </section>
+
+        <section class="beach-about" id="sobre-a-praia">
+            <div class="beach-shell beach-about-grid">
+                <div class="beach-about-copy">
+                    <span class="beach-section-label">UM LUGAR, MUITAS HISTÓRIAS</span>
+                    <h2 id="story-title">Conheça a praia</h2>
+                    <p class="beach-lead" id="beach-story"></p>
+                    <p id="beach-context"></p>
+                    <div class="beach-tip">
+                        <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                        <p id="visit-tip"></p>
+                    </div>
+                </div>
+                <aside class="beach-review-card">
+                    <span class="beach-review-icon"><i class="fa-regular fa-comment-dots" aria-hidden="true"></i></span>
+                    <span class="beach-section-label">OPINIÕES DE VISITANTES</span>
+                    <h3>Veja avaliações recentes</h3>
+                    <p>Consulte comentários públicos e atualizados de pessoas que visitaram este lugar. As avaliações são exibidas no Google Maps.</p>
+                    <a class="beach-review-link" id="reviews-link" href="#" target="_blank" rel="noopener noreferrer">
+                        Ler avaliações no Google Maps
+                        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                    </a>
+                    <small>O portal não publica depoimentos sem fonte verificável.</small>
+                </aside>
+            </div>
+        </section>
+
+        <section class="beach-related-section" aria-labelledby="related-title">
+            <div class="beach-shell">
+                <div class="beach-related-heading">
+                    <div>
+                        <span class="beach-section-label">CONTINUE EXPLORANDO</span>
+                        <h2 id="related-title">Outras praias de Maceió</h2>
+                    </div>
+                    <a class="beach-text-link" href="index.html#praias">
+                        Ver todas
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+                <nav class="beach-related-grid" id="related-beaches" aria-label="Outras praias"></nav>
+            </div>
+        </section>
+    </main>
+
+    <footer class="beach-footer">
+        <div class="beach-shell beach-footer-inner">
+            <a class="beach-brand" href="index.html">
+                MACEIÓ<span>.</span>
+                <small>PORTAL TURÍSTICO</small>
+            </a>
+            <span>Descubra o litoral alagoano com respeito e cuidado.</span>
+            <a href="index.html#praias">Voltar ao portal <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/praia.js"></script>
+</body>
+</html>

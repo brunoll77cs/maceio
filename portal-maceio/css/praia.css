@@ -1,0 +1,608 @@
+:root {
+    --beach-primary: #087f8c;
+    --beach-primary-dark: #075763;
+    --beach-secondary: #d6a968;
+    --beach-dark: #102d35;
+    --beach-text: #617278;
+    --beach-light: #f5f8f7;
+    --beach-white: #ffffff;
+    --beach-title-font: 'Playfair Display', Georgia, serif;
+    --beach-body-font: 'DM Sans', Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    color: var(--beach-dark);
+    background: var(--beach-white);
+    font-family: var(--beach-body-font);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.beach-shell {
+    width: min(1120px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.beach-header {
+    position: absolute;
+    z-index: 2;
+    inset: 0 0 auto;
+    color: var(--beach-white);
+}
+
+.beach-nav {
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255, 255, 255, .22);
+}
+
+.beach-brand {
+    display: inline-block;
+    color: var(--beach-white);
+    font-family: var(--beach-title-font);
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    line-height: 1;
+}
+
+.beach-brand span {
+    display: inline;
+    color: var(--beach-secondary);
+}
+
+.beach-brand small {
+    display: block;
+    margin-top: 6px;
+    font-family: var(--beach-body-font);
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+
+.beach-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: rgba(255, 255, 255, .9);
+    font-size: 12px;
+    font-weight: 600;
+    transition: color .2s ease;
+}
+
+.beach-back-link:hover,
+.beach-footer a:hover {
+    color: var(--beach-secondary);
+}
+
+.beach-hero {
+    min-height: 690px;
+    height: min(820px, 94vh);
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    color: var(--beach-white);
+    background: var(--beach-dark);
+}
+
+.beach-hero-image,
+.beach-hero-shade {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.beach-hero-image {
+    object-fit: cover;
+    object-position: center 54%;
+}
+
+.beach-hero-shade {
+    background: linear-gradient(90deg, rgba(8, 29, 34, .82), rgba(8, 29, 34, .35) 58%, rgba(8, 29, 34, .05)),
+        linear-gradient(0deg, rgba(8, 29, 34, .6), transparent 55%);
+}
+
+.beach-hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 150px;
+    padding-bottom: 68px;
+}
+
+.beach-eyebrow,
+.beach-section-label {
+    color: var(--beach-secondary);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.beach-hero h1 {
+    max-width: 760px;
+    margin: 20px 0 16px;
+    font-family: var(--beach-title-font);
+    font-size: clamp(48px, 7vw, 82px);
+    font-weight: 500;
+    line-height: 1.06;
+}
+
+.beach-hero-content > p {
+    max-width: 620px;
+    margin: 0;
+    color: rgba(255, 255, 255, .88);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.beach-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.beach-button {
+    min-height: 50px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 0 20px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: transform .2s ease, background .2s ease, color .2s ease;
+}
+
+.beach-button:hover {
+    transform: translateY(-2px);
+}
+
+.beach-button-gold {
+    color: var(--beach-dark);
+    background: var(--beach-secondary);
+}
+
+.beach-button-gold:hover {
+    background: #e2bd82;
+}
+
+.beach-button-outline {
+    border: 1px solid rgba(255, 255, 255, .7);
+    color: var(--beach-white);
+}
+
+.beach-button-outline:hover {
+    color: var(--beach-dark);
+    background: var(--beach-white);
+}
+
+.beach-photo-credit {
+    display: inline-block;
+    margin-top: 18px;
+    color: rgba(255, 255, 255, .75);
+    font-size: 10px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.beach-photo-credit:hover {
+    color: var(--beach-white);
+}
+
+.beach-facts {
+    position: relative;
+    z-index: 1;
+    background: var(--beach-white);
+    box-shadow: 0 12px 35px rgba(16, 45, 53, .07);
+}
+
+.beach-fact-grid {
+    min-height: 120px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+}
+
+.beach-fact {
+    min-height: 64px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 8px 26px;
+    border-right: 1px solid #e8eeed;
+}
+
+.beach-fact:first-child {
+    padding-left: 0;
+}
+
+.beach-fact:last-child {
+    border: 0;
+}
+
+.beach-fact-icon,
+.beach-review-icon {
+    width: 46px;
+    height: 46px;
+    flex: 0 0 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--beach-primary);
+    background: #edf6f5;
+}
+
+.beach-fact-label {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--beach-text);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+}
+
+.beach-fact strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.beach-about {
+    padding: 105px 0;
+    background: var(--beach-light);
+}
+
+.beach-about-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(280px, .75fr);
+    align-items: center;
+    gap: 80px;
+}
+
+.beach-section-label {
+    color: var(--beach-primary);
+    font-size: 9px;
+}
+
+.beach-about-copy h2,
+.beach-related-heading h2 {
+    margin: 16px 0 20px;
+    font-family: var(--beach-title-font);
+    font-size: clamp(34px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.beach-about-copy > p {
+    color: var(--beach-text);
+    font-size: 14px;
+    line-height: 1.95;
+}
+
+.beach-about-copy .beach-lead {
+    color: var(--beach-dark);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.beach-tip {
+    display: flex;
+    gap: 13px;
+    margin-top: 28px;
+    padding: 18px 20px;
+    border-left: 3px solid var(--beach-secondary);
+    background: var(--beach-white);
+}
+
+.beach-tip > i {
+    margin-top: 3px;
+    color: var(--beach-primary);
+}
+
+.beach-tip p {
+    margin: 0;
+    color: var(--beach-text);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.beach-review-card {
+    padding: 36px;
+    background: var(--beach-white);
+    box-shadow: 0 18px 50px rgba(16, 45, 53, .08);
+}
+
+.beach-review-icon {
+    margin-bottom: 25px;
+}
+
+.beach-review-card h3 {
+    margin: 15px 0 12px;
+    font-family: var(--beach-title-font);
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+.beach-review-card > p {
+    margin-bottom: 22px;
+    color: var(--beach-text);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.beach-review-link,
+.beach-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--beach-primary);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.beach-review-link:hover,
+.beach-text-link:hover {
+    color: var(--beach-primary-dark);
+}
+
+.beach-review-card small {
+    display: block;
+    margin-top: 22px;
+    padding-top: 16px;
+    border-top: 1px solid #e8eeed;
+    color: var(--beach-text);
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.beach-related-section {
+    padding: 90px 0 100px;
+}
+
+.beach-related-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.beach-related-heading h2 {
+    margin-bottom: 0;
+}
+
+.beach-related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.beach-related-card {
+    min-height: 185px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    padding: 22px;
+    color: var(--beach-white);
+    background-color: var(--beach-dark);
+    background-position: center;
+    background-size: cover;
+}
+
+.beach-related-card::before {
+    position: absolute;
+    inset: 0;
+    content: "";
+    background: linear-gradient(0deg, rgba(8, 29, 34, .84), rgba(8, 29, 34, .02) 85%);
+    transition: opacity .2s ease;
+}
+
+.beach-related-card:hover::before {
+    opacity: .78;
+}
+
+.beach-related-card span {
+    position: relative;
+    font-family: var(--beach-title-font);
+    font-size: 23px;
+}
+
+.beach-not-found {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 24px;
+    text-align: center;
+    background: var(--beach-light);
+}
+
+.beach-not-found h1 {
+    margin-bottom: 12px;
+    font-family: var(--beach-title-font);
+    font-size: clamp(36px, 6vw, 56px);
+}
+
+.beach-not-found p {
+    max-width: 520px;
+    color: var(--beach-text);
+    line-height: 1.8;
+}
+
+.beach-not-found a {
+    margin-top: 12px;
+    padding: 14px 18px;
+    color: var(--beach-white);
+    background: var(--beach-primary);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.beach-footer {
+    color: rgba(255, 255, 255, .8);
+    background: var(--beach-dark);
+}
+
+.beach-footer-inner {
+    min-height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.beach-footer-inner > span,
+.beach-footer-inner > a:last-child {
+    font-size: 11px;
+}
+
+.beach-footer-inner > a:last-child {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+}
+
+@media (max-width: 760px) {
+    .beach-shell {
+        width: min(100% - 36px, 600px);
+    }
+
+    .beach-nav {
+        min-height: 76px;
+    }
+
+    .beach-hero {
+        min-height: 650px;
+        height: 88vh;
+        max-height: 800px;
+    }
+
+    .beach-hero-content {
+        padding-bottom: 46px;
+    }
+
+    .beach-hero-shade {
+        background: linear-gradient(0deg, rgba(8, 29, 34, .87), rgba(8, 29, 34, .08) 95%);
+    }
+
+    .beach-hero-content > p {
+        font-size: 14px;
+    }
+
+    .beach-fact-grid {
+        grid-template-columns: 1fr;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .beach-fact,
+    .beach-fact:first-child {
+        min-height: 70px;
+        padding: 10px 0;
+        border-right: 0;
+        border-bottom: 1px solid #e8eeed;
+    }
+
+    .beach-fact:last-child {
+        border-bottom: 0;
+    }
+
+    .beach-about {
+        padding: 75px 0;
+    }
+
+    .beach-about-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .beach-review-card {
+        padding: 28px;
+    }
+
+    .beach-related-section {
+        padding: 70px 0;
+    }
+
+    .beach-related-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .beach-related-card {
+        min-height: 155px;
+        padding: 16px;
+    }
+
+    .beach-footer-inner {
+        flex-wrap: wrap;
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }
+}
+
+@media (max-width: 440px) {
+    .beach-back-link {
+        font-size: 10px;
+    }
+
+    .beach-hero h1 {
+        font-size: 46px;
+    }
+
+    .beach-hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+        max-width: 270px;
+    }
+
+    .beach-button {
+        justify-content: space-between;
+    }
+
+    .beach-related-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .beach-related-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .beach-related-card {
+        min-height: 175px;
+    }
+
+    .beach-footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}

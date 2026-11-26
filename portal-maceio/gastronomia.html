@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubra restaurantes, cafés e sabores de Maceió. Um guia editorial de lugares para conhecer em sua viagem por Alagoas.">
+    <meta name="theme-color" content="#102d35">
+
+    <title>Onde comer em Maceió | Sabores de Alagoas</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/gastronomia.css">
+</head>
+
+<body>
+    <header class="food-header" id="topo">
+        <div class="food-container food-nav">
+            <a class="food-brand" href="index.html" aria-label="Voltar ao início do Portal Turístico de Maceió">
+                <span class="food-brand-name">MACEIÓ<span>.</span></span>
+                <small>PORTAL TURÍSTICO</small>
+            </a>
+            <a class="food-back-link" href="index.html#gastronomia">
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                Voltar ao início
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="food-hero">
+            <div class="food-hero-image" aria-hidden="true"></div>
+            <div class="food-container food-hero-content">
+                <nav aria-label="Navegação estrutural">
+                    <ol class="food-breadcrumb">
+                        <li><a href="index.html">Início</a></li>
+                        <li aria-hidden="true">/</li>
+                        <li aria-current="page">Gastronomia</li>
+                    </ol>
+                </nav>
+                <span class="food-eyebrow">UM ROTEIRO DE SABORES</span>
+                <h1 id="food-title">Onde comer<br>em <em>Maceió.</em></h1>
+                <p id="food-intro">Sabores regionais, receitas do mar e bons endereços para fazer cada parada da viagem valer a pena.</p>
+            </div>
+        </section>
+
+        <section class="food-guide" aria-labelledby="food-list-heading">
+            <div class="food-container">
+                <div class="food-guide-heading">
+                    <div>
+                        <span class="food-eyebrow food-eyebrow-dark">ESCOLHAS PARA O SEU ROTEIRO</span>
+                        <h2 id="food-list-heading">Encontre seu próximo sabor.</h2>
+                    </div>
+                    <a class="food-all-link" href="gastronomia.html">Ver todas as categorias <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+
+                <nav class="food-category-nav" aria-label="Categorias gastronômicas" data-food-categories></nav>
+
+                <div class="food-place-grid" id="food-places" aria-live="polite">
+                    <p class="food-loading">Carregando sugestões gastronômicas…</p>
+                </div>
+
+                <p class="food-editorial-note">
+                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                    Seleção editorial, sem ordem de classificação. Endereços, horários e avaliações podem mudar; confirme as informações antes de visitar.
+                </p>
+            </div>
+        </section>
+
+        <section class="food-callout">
+            <div class="food-container food-callout-inner">
+                <div>
+                    <span class="food-eyebrow">CONTINUE EXPLORANDO</span>
+                    <h2>O melhor da viagem ainda está por descobrir.</h2>
+                </div>
+                <a class="food-button" href="explore.html">Explore Maceió <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="food-footer">
+        <div class="food-container food-footer-inner">
+            <a class="food-brand" href="index.html"><span class="food-brand-name">MACEIÓ<span>.</span></span><small>PORTAL TURÍSTICO</small></a>
+            <p>Sabores e histórias de Alagoas esperam por você.</p>
+            <a class="food-footer-top" href="#topo">Voltar ao topo <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+        </div>
+    </footer>
+
+    <script src="js/gastronomia.js"></script>
+</body>
+
+</html>

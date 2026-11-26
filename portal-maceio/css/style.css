@@ -1,0 +1,1379 @@
+
+/* ==========================================
+   1. VARIÁVEIS E CONFIGURAÇÕES GERAIS
+========================================== */
+
+:root {
+    --primary: #087f8c;
+    --primary-dark: #075763;
+    --secondary: #d6a968;
+    --dark: #102d35;
+    --text: #617278;
+    --light: #f2e3cb;
+    --white: #ffffff;
+
+    --font-title: 'Playfair Display', serif;
+    --font-body: 'DM Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--dark);
+    overflow-x: hidden;
+    
+}
+
+a {
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+}
+
+section {
+    overflow: hidden;
+}
+
+.section-eyebrow {
+    color: var(--primary);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    display: inline-block;
+}
+
+
+/* ==========================================
+   2. CABEÇALHO
+========================================== */
+
+.main-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 15px 0;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.main-header.scrolled {
+    position: fixed;
+    background: rgba(12, 43, 51, 0.97);
+    padding: 5px 0;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12);
+    backdrop-filter: blur(12px);
+}
+
+.navbar {
+    padding: 12px 0;
+}
+
+.brand-logo {
+    color: var(--white) !important;
+    font-family: var(--font-title);
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1;
+}
+
+.brand-logo span {
+    color: var(--secondary);
+}
+
+.brand-logo small {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 3px;
+    margin-top: 7px;
+}
+
+.navbar-nav {
+    gap: 12px;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 12px 13px !important;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--secondary);
+}
+
+.header-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 21px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 3px;
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.header-button:hover {
+    background: var(--white);
+    color: var(--dark);
+}
+
+.navbar-toggler {
+    border: 1px solid rgba(255,255,255,0.6);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+
+/* ==========================================
+   3. BANNER PRINCIPAL
+========================================== */
+
+.hero-section {
+    min-height: 760px;
+    height: 100vh;
+    max-height: none;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 30, 37, 0.78) 0%,
+            rgba(5, 30, 37, 0.45) 48%,
+            rgba(5, 30, 37, 0.12) 100%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(5, 30, 37, 0.35),
+            transparent 40%
+        ),
+        url('../assets/img/praia-tropical-vista-do-alto.png');
+
+    background-size: cover;
+    background-position: center;
+    background-color: #087f8c;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.20),
+        transparent 35%
+    );
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 60px;
+}
+
+.hero-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 28px;
+}
+
+.hero-label span {
+    width: 32px;
+    height: 1px;
+    background: var(--secondary);
+}
+
+.hero-content h1 {
+    font-family: var(--font-title);
+    font-size: clamp(55px, 7vw, 92px);
+    line-height: 1.08;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 em {
+    color: #e7c38d;
+    font-weight: 500;
+}
+
+.hero-content p {
+    max-width: 480px;
+    font-size: 15px;
+    line-height: 1.9;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 35px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-primary-custom {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 17px 24px;
+    background: var(--secondary);
+    color: #20343a;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background: var(--white);
+    color: var(--dark);
+    transform: translateY(-3px);
+}
+
+.btn-secondary-custom {
+    padding: 16px 20px;
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 600;
+    border-bottom: 1px solid rgba(255,255,255,0.65);
+    transition: 0.3s;
+}
+
+.btn-secondary-custom:hover {
+    color: var(--secondary);
+    border-color: var(--secondary);
+}
+
+.hero-footer {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 2;
+}
+
+.hero-location,
+.hero-scroll {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.85);
+}
+
+.hero-location i,
+.hero-scroll i {
+    color: var(--secondary);
+}
+
+.hero-location i {
+    margin-right: 8px;
+}
+
+.hero-scroll {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+/* ==========================================
+   4. APRESENTAÇÃO
+========================================== */
+
+.intro-section {
+    position: relative;
+    isolation: isolate;
+    padding: 115px 0;
+    background:
+        linear-gradient(90deg, rgba(7, 32, 39, .66), rgba(7, 32, 39, .72)),
+        url('../assets/img/orlamaceio.jpeg') center 53% / cover no-repeat;
+}
+
+.intro-content {
+    max-width: 690px;
+    margin: 0 0 0 auto;
+    text-align: left;
+}
+
+.intro-content .section-eyebrow {
+    color: var(--secondary);
+}
+
+.intro-content h2 {
+    font-family: var(--font-title);
+    font-size: clamp(34px, 4vw, 51px);
+    line-height: 1.3;
+    font-weight: 500;
+    margin: 25px 0;
+    color: var(--white);
+}
+
+.intro-content h2 span {
+    display: block;
+    color: var(--secondary);
+}
+
+.intro-content p {
+    max-width: 690px;
+    margin: 0 0 18px;
+    color: rgba(255, 255, 255, .9);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.intro-content p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* ==========================================
+   5. TÍTULOS DAS SEÇÕES
+========================================== */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    margin-bottom: 55px;
+}
+
+.section-heading h2 {
+    font-family: var(--font-title);
+    font-size: clamp(35px, 4vw, 49px);
+    color: var(--dark);
+    margin: 18px 0 15px;
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 14px;
+    max-width: 500px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.section-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--primary);
+    transition: 0.3s;
+}
+
+.section-link:hover {
+    color: var(--secondary);
+    border-color: var(--secondary);
+}
+
+
+/* ==========================================
+   6. PRAIAS
+========================================== */
+
+.beaches-section {
+    padding: 110px 0;
+    background: var(--light);
+}
+
+.beach-card {
+    position: relative;
+    z-index: 0;
+    background: #ffffff;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(16, 45, 53, .07);
+    transform: translateY(0) scale(1);
+    transition: transform .45s cubic-bezier(.2, .75, .25, 1), box-shadow .45s ease;
+}
+
+.beach-card:hover {
+    z-index: 1;
+    transform: translateY(-10px) scale(1.045);
+    box-shadow: 0 22px 44px rgba(16, 45, 53, .2);
+}
+
+.beach-image {
+    height: 290px;
+    position: relative;
+    overflow: hidden;
+    background: none;
+}
+
+.beach-image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: var(--beach-image);
+    background-size: cover;
+    background-position: center;
+    transform: scale(1);
+    transition: transform .8s cubic-bezier(.2, .75, .25, 1), filter .5s ease;
+}
+
+.beach-card:hover .beach-image {
+    filter: saturate(1.08);
+}
+
+.beach-card:hover .beach-image::before {
+    transform: scale(1.12);
+}
+
+.beach-ponta-verde {
+    --beach-image: linear-gradient(135deg, rgba(8,127,140,.12), rgba(0,0,0,.05)),
+        url('../assets/praias/ponta-verde.jpg');
+}
+
+.beach-pajucara {
+    --beach-image: linear-gradient(135deg, rgba(8,127,140,.10), rgba(0,0,0,.05)),
+        url('../assets/praias/pajucara.jpg');
+}
+
+.beach-ipioca {
+    --beach-image: linear-gradient(135deg, rgba(8,127,140,.10), rgba(0,0,0,.05)),
+        url('../assets/praias/ipioca.jpg');
+}
+
+.beach-cruz {
+    --beach-image: linear-gradient(135deg, rgba(8,127,140,.10), rgba(0,0,0,.05)),
+        url('../assets/praias/cruz-das-almas.jpg');
+}
+
+.beach-number {
+    position: absolute;
+    top: 20px;
+    left: 22px;
+    color: #ffffff;
+    font-family: var(--font-title);
+    font-size: 24px;
+    text-shadow: 0 2px 8px rgba(0,0,0,.3);
+}
+
+.beach-tag {
+    position: absolute;
+    right: 18px;
+    top: 20px;
+    background: var(--white);
+    color: var(--primary-dark);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 10px 13px;
+}
+
+.beach-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 25px 5px 15px;
+    border-bottom: 1px solid #e9eeee;
+}
+
+.beach-category {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--primary);
+}
+
+.beach-info h3 {
+    font-family: var(--font-title);
+    font-size: 27px;
+    margin: 9px 0;
+    color: var(--dark);
+}
+
+.beach-info p {
+    color: var(--text);
+    font-size: 12px;
+    line-height: 1.8;
+    max-width: 420px;
+    margin: 0;
+}
+
+.beach-info > a {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dce6e6;
+    border-radius: 50%;
+    color: var(--primary);
+    transition: 0.3s;
+}
+
+.beach-info > a:hover {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+}
+
+
+/* ==========================================
+   7. EXPERIÊNCIAS
+========================================== */
+
+.experiences-section {
+    padding: 110px 0;
+    background: var(--light);
+}
+
+.experience-card {
+    height: 100%;
+    background: #ffffff;
+    padding: 40px 32px;
+    border: 1px solid #edf1f0;
+    transition: 0.35s ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(16,45,53,.08);
+}
+
+.experience-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8f4f3;
+    color: var(--primary);
+    font-size: 23px;
+    margin-bottom: 30px;
+    border-radius: 50%;
+}
+
+.experience-card > span {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--secondary);
+}
+
+.experience-card h3 {
+    font-family: var(--font-title);
+    font-size: 26px;
+    margin: 15px 0;
+    color: var(--dark);
+}
+
+.experience-card p {
+    font-size: 13px;
+    color: var(--text);
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.experience-card > a {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s;
+}
+
+.experience-card > a:hover {
+    color: var(--secondary);
+}
+
+
+/* ==========================================
+   8. GASTRONOMIA
+========================================== */
+
+.gastronomy-section {
+    padding: 82px 0 88px;
+    background: var(--light);
+}
+
+.gastronomy-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    margin-bottom: 42px;
+}
+
+.gastronomy-heading h2 {
+    max-width: 720px;
+    margin: 10px 0 0;
+    color: #41475a;
+    font-family: var(--font-body);
+    font-size: clamp(29px, 3vw, 38px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.gastronomy-heading .section-eyebrow {
+    color: #f27854;
+    font-size: 10px;
+    letter-spacing: 1.2px;
+}
+
+.gastronomy-heading-actions {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 16px;
+}
+
+.gastronomy-all-link {
+    display: inline-flex;
+    min-width: 150px;
+    height: 54px;
+    align-items: center;
+    justify-content: center;
+    margin-right: 28px;
+    border: 1px solid rgba(65, 71, 90, .22);
+    border-radius: 30px;
+    color: #41475a;
+    font-size: 14px;
+    transition: color .25s ease, background .25s ease, border-color .25s ease;
+}
+
+.gastronomy-all-link:hover {
+    border-color: var(--dark);
+    color: var(--white);
+    background: var(--dark);
+}
+
+.gastronomy-carousel {
+    position: relative;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+}
+
+.gastronomy-viewport {
+    overflow: hidden;
+    padding-bottom: 10px;
+}
+
+.gastronomy-track {
+    display: flex;
+    gap: 22px;
+    transition: transform .72s cubic-bezier(.22, .61, .36, 1);
+    will-change: transform;
+}
+
+.gastronomy-card {
+    display: flex;
+    flex: 0 0 clamp(290px, 19.3vw, 370px);
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid rgba(65, 71, 90, .07);
+    border-radius: 12px;
+    color: #41475a;
+    background: #faeee5;
+    box-shadow: 0 7px 22px rgba(48, 47, 45, .06);
+    transition: color .25s ease, transform .25s ease, box-shadow .25s ease;
+}
+
+.gastronomy-card img {
+    display: block;
+    width: 100%;
+    height: clamp(205px, 12.6vw, 242px);
+    flex: 0 0 auto;
+    object-fit: cover;
+    transition: transform .8s cubic-bezier(.2, .7, .2, 1);
+}
+
+.gastronomy-card:hover {
+    color: #f27854;
+    box-shadow: 0 13px 30px rgba(48, 47, 45, .12);
+    transform: translateY(-4px);
+}
+
+.gastronomy-card-copy {
+    display: flex;
+    min-height: 84px;
+    align-items: center;
+    padding: 18px 30px;
+}
+
+.gastronomy-card-copy strong {
+    font-family: var(--font-body);
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.gastronomy-card-link {
+    display: flex;
+    min-height: 54px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    border-top: 1px solid rgba(65, 71, 90, .1);
+    color: #4387b5;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.gastronomy-card:hover img {
+    transform: scale(1.04);
+}
+
+.gastronomy-card-link i {
+    transition: transform .25s ease;
+}
+
+.gastronomy-card:hover .gastronomy-card-link i {
+    transform: translateX(4px);
+}
+
+.gastronomy-card:focus-visible,
+.gastronomy-control:focus-visible,
+.gastronomy-all-link:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 4px;
+}
+
+.gastronomy-control {
+    display: grid;
+    width: 54px;
+    height: 54px;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(65, 71, 90, .22);
+    color: #41475a;
+    background: transparent;
+    transition: color .2s ease, background .2s ease, border-color .2s ease;
+}
+
+.gastronomy-control:hover {
+    color: var(--white);
+    border-color: #41475a;
+    background: #41475a;
+}
+
+
+/* ==========================================
+   9. HOSPEDAGEM
+========================================== */
+
+.stay-section {
+    padding: 110px 0;
+    background: var(--light);
+}
+
+.stay-card {
+    background: #ffffff;
+    height: 100%;
+    padding: 38px 30px;
+    border-bottom: 3px solid transparent;
+    transition: 0.3s;
+}
+
+.stay-card:hover {
+    border-color: var(--secondary);
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(16,45,53,.06);
+}
+
+.stay-icon {
+    color: var(--primary);
+    font-size: 28px;
+    margin-bottom: 24px;
+}
+
+.stay-card h3 {
+    font-family: var(--font-title);
+    font-size: 25px;
+    margin-bottom: 13px;
+}
+
+.stay-card p {
+    font-size: 13px;
+    line-height: 1.9;
+    color: var(--text);
+    margin: 0;
+}
+
+
+/* ==========================================
+   10. GALERIA
+========================================== */
+
+.gallery-section {
+    padding: 110px 0;
+    background: var(--light);
+}
+
+.gallery-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.gallery-heading h2 {
+    font-family: var(--font-title);
+    font-size: clamp(35px, 4vw, 49px);
+    margin: 17px 0;
+}
+
+.gallery-heading p {
+    color: var(--text);
+    font-size: 13px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr;
+    grid-template-rows: 230px 230px;
+    gap: 15px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    background-position: center;
+    background-size: cover;
+    transition: 0.4s;
+}
+
+.gallery-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(5,30,37,.65), transparent 55%);
+    transition: 0.3s;
+}
+
+.gallery-item:hover::before {
+    background: linear-gradient(0deg, rgba(5,30,37,.8), rgba(5,30,37,.05));
+}
+
+.gallery-item:hover {
+    transform: scale(1.01);
+}
+
+.gallery-item span {
+    position: absolute;
+    left: 22px;
+    bottom: 20px;
+    color: #ffffff;
+    font-family: var(--font-title);
+    font-size: 21px;
+    z-index: 2;
+}
+
+.gallery-large {
+    grid-row: span 2;
+}
+
+.gallery-one {
+    background-image: url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=85');
+}
+
+.gallery-two {
+    background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=85');
+}
+
+.gallery-three {
+    background-image: url('https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=85');
+}
+
+.gallery-four {
+    background-image: url('https://images.unsplash.com/photo-1473116763249-2faaef81ccda?auto=format&fit=crop&w=800&q=85');
+}
+
+.gallery-five {
+    background-image: url('https://images.unsplash.com/photo-1498307833015-e7b400441eb8?auto=format&fit=crop&w=800&q=85');
+}
+
+
+/* ==========================================
+   11. CHAMADA FINAL
+========================================== */
+
+.final-cta {
+    padding: 105px 20px;
+    text-align: center;
+    color: #ffffff;
+    background:
+        linear-gradient(rgba(7, 49, 58, .88), rgba(7, 49, 58, .88)),
+        url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1800&q=85')
+        center/cover;
+}
+
+.final-cta .section-eyebrow {
+    color: var(--secondary);
+}
+
+.final-cta h2 {
+    font-family: var(--font-title);
+    font-size: clamp(38px, 5vw, 58px);
+    margin: 22px 0;
+}
+
+.final-cta p {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    color: rgba(255,255,255,.8);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* ==========================================
+   12. RODAPÉ
+========================================== */
+
+.main-footer {
+    background: #102d35;
+    color: var(--white);
+    padding: 75px 0 20px;
+}
+
+.footer-logo {
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.footer-description {
+    max-width: 300px;
+    font-size: 12px;
+    line-height: 2;
+    color: rgba(255,255,255,.62);
+}
+
+.main-footer h4 {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    color: var(--secondary);
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 14px;
+}
+
+.footer-links a {
+    color: rgba(255,255,255,.68);
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--secondary);
+    padding-left: 4px;
+}
+
+.footer-social-text {
+    font-size: 12px;
+    color: rgba(255,255,255,.68);
+}
+
+.social-links {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255,255,255,.22);
+    color: #ffffff;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: var(--secondary);
+    color: var(--dark);
+    border-color: var(--secondary);
+}
+
+.footer-bottom {
+    margin-top: 65px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,.12);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-bottom p {
+    margin: 0;
+    font-size: 11px;
+    color: rgba(255,255,255,.52);
+}
+
+.footer-bottom a {
+    font-size: 11px;
+    color: var(--secondary);
+}
+
+.footer-bottom a i {
+    margin-left: 7px;
+}
+
+
+/* ==========================================
+   13. BOTÃO VOLTAR AO TOPO
+========================================== */
+
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(0,0,0,.15);
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--secondary);
+    color: var(--dark);
+}
+
+
+/* ==========================================
+   14. ANIMAÇÕES DE ENTRADA
+========================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==========================================
+   15. RESPONSIVIDADE - TABLETS
+========================================== */
+
+@media (max-width: 991px) {
+
+    .main-header {
+        background: rgba(9, 39, 47, 0.96);
+        padding: 5px 0;
+    }
+
+    .main-header.scrolled {
+        position: fixed;
+    }
+
+    .navbar-collapse {
+        padding: 20px 0;
+    }
+
+    .navbar-nav {
+        gap: 0;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 12px 0 !important;
+    }
+
+    .header-button {
+        margin-top: 15px;
+    }
+
+    .hero-section {
+        min-height: 720px;
+        height: 90vh;
+    }
+
+    .gallery-grid {
+        grid-template-rows: 190px 190px;
+    }
+
+}
+
+
+/* ==========================================
+   16. RESPONSIVIDADE - CELULARES
+========================================== */
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        min-height: 700px;
+        height: 90vh;
+        max-height: none;
+        background-position: 58% center;
+    }
+
+    .hero-content {
+        padding-top: 100px;
+    }
+
+    .hero-content h1 {
+        font-size: 53px;
+    }
+
+    .hero-content p {
+        font-size: 13px;
+        max-width: 340px;
+    }
+
+    .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .hero-footer {
+        bottom: 25px;
+    }
+
+    .hero-scroll {
+        display: none;
+    }
+
+    .intro-section {
+        padding: 80px 20px;
+    }
+
+    .intro-content h2 {
+        font-size: 35px;
+    }
+
+    .beaches-section,
+    .experiences-section,
+    .gastronomy-section,
+    .stay-section,
+    .gallery-section {
+        padding: 75px 0;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-bottom: 35px;
+    }
+
+    .beach-image {
+        height: 250px;
+    }
+
+    .beach-info h3 {
+        font-size: 24px;
+    }
+
+    .gastronomy-heading h2 {
+        font-size: 32px;
+    }
+
+    .gastronomy-card {
+        flex-basis: 82vw;
+    }
+
+    .gastronomy-track {
+        gap: 16px;
+    }
+
+    .gastronomy-control {
+        width: 42px;
+        height: 42px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 230px 170px 170px;
+        gap: 10px;
+    }
+
+    .gallery-large {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .gallery-item span {
+        font-size: 16px;
+        left: 13px;
+        bottom: 14px;
+    }
+
+    .final-cta {
+        padding: 80px 20px;
+    }
+
+    .main-footer {
+        padding-top: 60px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 45px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .gastronomy-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .gastronomy-card {
+        flex-basis: 340px;
+    }
+}
+
+@media (max-width: 767px) {
+    .gastronomy-section {
+        padding: 70px 0 65px;
+    }
+
+    .gastronomy-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 19px;
+        margin-bottom: 28px;
+    }
+
+    .gastronomy-heading-actions {
+        gap: 10px;
+    }
+
+    .gastronomy-all-link {
+        min-width: 126px;
+        height: 42px;
+        margin-right: 4px;
+        font-size: 12px;
+    }
+
+    .gastronomy-card img {
+        height: 210px;
+    }
+
+    .gastronomy-card-copy {
+        min-height: 76px;
+        padding: 15px 20px;
+    }
+
+    .gastronomy-card-copy strong {
+        font-size: 19px;
+    }
+
+    .gastronomy-card-link {
+        min-height: 48px;
+        padding: 0 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gastronomy-track,
+    .gastronomy-card img,
+    .gastronomy-card {
+        transition-duration: .01ms;
+    }
+}
+
+
+/* ==========================================
+   17. RESPONSIVIDADE - TELAS PEQUENAS
+========================================== */
+
+@media (max-width: 400px) {
+
+    .brand-logo {
+        font-size: 24px;
+    }
+
+    .hero-content h1 {
+        font-size: 45px;
+    }
+
+    .hero-label {
+        font-size: 9px;
+    }
+
+    .beach-image {
+        height: 210px;
+    }
+
+    .beach-info p {
+        font-size: 11px;
+    }
+
+    .gallery-grid {
+        grid-template-rows: 200px 150px 150px;
+    }
+
+}

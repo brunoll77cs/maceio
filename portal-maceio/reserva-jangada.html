@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Informe os dados da sua viagem para consultar o passeio de jangada em Pajuçara, Maceió.">
+
+    <title>Consultar Passeio de Jangada | Maceió</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/passeio.css">
+</head>
+
+<body class="booking-page">
+    <header class="trip-header">
+        <div class="trip-container trip-nav">
+            <a class="trip-brand" href="index.html" aria-label="Portal Turístico de Maceió">
+                MACEIÓ<span>.</span>
+                <small>PORTAL TURÍSTICO</small>
+            </a>
+            <a class="trip-back-link" href="passeio-jangada.html">
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+                Voltar ao passeio
+            </a>
+        </div>
+    </header>
+
+    <main class="booking-main">
+        <div class="trip-container booking-layout">
+            <section class="booking-intro">
+                <span class="trip-section-label">PAJUÇARA · MACEIÓ</span>
+                <h1>Vamos planejar<br>seu passeio?</h1>
+                <p>Conte um pouco sobre a sua viagem. Esta demonstração ajuda a organizar os dados que serão necessários para consultar o operador.</p>
+                <div class="booking-summary">
+                    <i class="fa-solid fa-sailboat" aria-hidden="true"></i>
+                    <div><strong>Passeio de jangada</strong><span>Piscinas naturais de Pajuçara</span></div>
+                </div>
+            </section>
+
+            <section class="booking-form-card" aria-labelledby="booking-form-title">
+                <div class="booking-form-heading">
+                    <span class="trip-section-label">CONSULTA DE DISPONIBILIDADE</span>
+                    <h2 id="booking-form-title">Seus dados de contato</h2>
+                    <p>Preencha os campos para continuar a simulação.</p>
+                </div>
+
+                <div class="demo-notice" role="note">
+                    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+                    <p><strong>Modo de demonstração:</strong> este formulário não envia nem armazena seus dados. A integração de reservas será configurada posteriormente.</p>
+                </div>
+
+                <form id="bookingForm">
+                    <div class="booking-fields">
+                        <div class="booking-field booking-field-full">
+                            <label for="fullName">Nome completo</label>
+                            <input id="fullName" name="fullName" type="text" autocomplete="name" required minlength="3" placeholder="Como podemos chamar você?">
+                        </div>
+
+                        <div class="booking-field">
+                            <label for="email">E-mail</label>
+                            <input id="email" name="email" type="email" autocomplete="email" required placeholder="voce@email.com">
+                        </div>
+
+                        <div class="booking-field">
+                            <label for="phone">Telefone / WhatsApp</label>
+                            <input id="phone" name="phone" type="tel" autocomplete="tel" required inputmode="tel" placeholder="(82) 99999-9999">
+                        </div>
+
+                        <div class="booking-field">
+                            <label for="date">Data desejada</label>
+                            <input id="date" name="date" type="date" required>
+                        </div>
+
+                        <div class="booking-field">
+                            <label for="people">Pessoas no grupo</label>
+                            <select id="people" name="people" required>
+                                <option value="" selected disabled>Selecione</option>
+                                <option value="1">1 pessoa</option>
+                                <option value="2">2 pessoas</option>
+                                <option value="3">3 pessoas</option>
+                                <option value="4">4 pessoas</option>
+                                <option value="5">5 pessoas</option>
+                                <option value="6">6 pessoas</option>
+                                <option value="7">7 pessoas</option>
+                                <option value="8">8 pessoas</option>
+                                <option value="9+">9 pessoas ou mais</option>
+                            </select>
+                        </div>
+
+                        <div class="booking-field booking-field-full">
+                            <label for="message">Observações <span>(opcional)</span></label>
+                            <textarea id="message" name="message" rows="3" placeholder="Conte se tem alguma preferência ou dúvida."></textarea>
+                        </div>
+                    </div>
+
+                    <label class="booking-consent" for="privacyConsent">
+                        <input id="privacyConsent" name="privacyConsent" type="checkbox" required>
+                        <span>Entendi que este formulário é demonstrativo e que meus dados não serão enviados nem armazenados.</span>
+                    </label>
+
+                    <button class="trip-button trip-button-teal booking-submit" type="submit">
+                        Continuar solicitação
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+
+                    <p class="booking-feedback" id="bookingFeedback" role="status" aria-live="polite" hidden>
+                        <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+                        Demonstração concluída. Nenhum dado foi enviado ou salvo.
+                    </p>
+                    <p class="booking-privacy">Não solicitamos CPF para esta consulta demonstrativa.</p>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="trip-footer">
+        <div class="trip-container">
+            <a class="trip-brand" href="index.html">MACEIÓ<span>.</span><small>PORTAL TURÍSTICO</small></a>
+            <a href="passeio-jangada.html">Voltar ao passeio</a>
+        </div>
+    </footer>
+    <script src="js/reserva-jangada.js"></script>
+</body>
+</html>

@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Maceió: catálogo completo de praias, experiências, gastronomia alagoana, roteiros de 1 a 7 dias e mapa turístico interativo.">
+
+    <title>Explore Maceió | Guia Completo, Roteiros e Mapa Interativo</title>
+
+    <!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS exclusivo da página Explore -->
+    <link rel="stylesheet" href="css/explore.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO FIXO -->
+    <header class="explore-header" id="topo">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+
+                <a class="navbar-brand brand-logo" href="index.html">
+                    MACEIÓ<span>.</span>
+                    <small>PORTAL TURÍSTICO</small>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuExplore"
+                    aria-controls="menuExplore"
+                    aria-expanded="false"
+                    aria-label="Abrir menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menuExplore">
+
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#lugares">01. Lugares</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experiencias">02. Experiências</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#cultura">03. Cultura & Sabores</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#roteiros">04. Roteiros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#mapa">05. Mapa</a>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex align-items-center gap-2 flex-wrap">
+                        <button type="button" class="btn-saved-list" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRoteiro">
+                            <i class="fa-solid fa-bookmark"></i>
+                            Meu Roteiro
+                            <span class="saved-badge" id="savedCount">0</span>
+                        </button>
+
+                        <a href="index.html" class="header-button">
+                            <i class="fa-solid fa-arrow-left"></i>
+                            Início
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- TOPO EDITORIAL + MOSAICO ASSIMÉTRICO -->
+        <section class="editorial-hero">
+            <div class="container">
+
+                <!-- Breadcrumb e metadados -->
+                <div class="editorial-topbar">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="index.html">Início</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Explore Maceió</li>
+                        </ol>
+                    </nav>
+
+                    <div class="editorial-meta">
+                        <span><i class="fa-solid fa-location-dot"></i> Maceió, Alagoas • Brasil</span>
+                    </div>
+                </div>
+
+                <!-- Título Editorial -->
+                <div class="editorial-title-row">
+                    <div>
+                        <span class="section-eyebrow">GUIA COMPLETO DO DESTINO</span>
+                        <h1>Explore cada canto de <em>Maceió.</em></h1>
+                    </div>
+                    <p class="editorial-lead"><strong>Pesquise praias cristalinas, reserve experiências no mar, mergulhe na gastronomia alagoana,
+                        escolha seu roteiro ideal e navegue pelo mapa interativo da cidade.</strong>
+                        
+                    </p>
+                </div>
+
+                <!-- Mosaico Assimétrico (Inspiração Editorial) -->
+                <div class="editorial-mosaic">
+                    <div class="mosaic-item mosaic-main">
+                        <img src="assets/IMG_20261125_151946.png"
+                             alt="Mar azul-turquesa da orla de Maceió">
+                        <div class="mosaic-caption">
+                            <span class="mosaic-tag">CARTÃO-POSTAL</span>
+                            <h3>Orla de Ponta Verde & Pajuçara</h3>
+                            <p>Coqueirais, calçadão vibrante e mar calmo com tonalidade caribenha.</p>
+                        </div>
+                    </div>
+
+                    <div class="mosaic-side">
+                        <div class="mosaic-item mosaic-sub">
+                            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85"
+                                 alt="Piscinas naturais e passeios de jangada">
+                            <div class="mosaic-caption">
+                                <span class="mosaic-tag">NO MAR</span>
+                                <h4>Piscinas Naturais</h4>
+                            </div>
+                        </div>
+
+                        <div class="mosaic-item mosaic-sub">
+                            <img src="assets/ipioca~2.jpg.jpeg"
+                                 alt="Litoral norte e falésias em Ipioca">
+                            <div class="mosaic-caption">
+                                <span class="mosaic-tag">LITORAL NORTE</span>
+                                <h4>Praia de Ipioca</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Resumo + Barra de Busca Rápida -->
+                <div class="editorial-overview-box">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-5">
+                            <span class="overview-kicker">PLANEJE SUA EXPERIÊNCIA</span>
+                            <h2>O Caribe Brasileiro ao seu alcance</h2>
+                            <div class="overview-pills">
+                                <span><i class="fa-solid fa-umbrella-beach"></i> 12+ Destinos</span>
+                                <span><i class="fa-solid fa-compass"></i> 4 Roteiros Prontos</span>
+                                <span><i class="fa-solid fa-map-pin"></i> Mapa Interativo</span>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-7">
+                            <p class="overview-desc">
+                                De piscinas naturais acessíveis por jangada tradicional até lagoas tranquilas no Pontal da Barra,
+                                Maceió combina infraestrutura urbana completa com paisagens preservadas. Use a busca abaixo
+                                ou navegue pelos cinco módulos interativos.
+                            </p>
+
+                            <div class="search-bar-wrapper">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                                <input type="text" id="globalSearchInput"
+                                       placeholder="Buscar praia, passeio, prato típico ou bairro (ex: Pajuçara, Sururu, Jangada)..."
+                                       aria-label="Buscar em Maceió">
+                                <button type="button" id="clearSearchBtn" class="btn-clear-search d-none" aria-label="Limpar busca">
+                                    <i class="fa-solid fa-xmark"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =======================================================
+             MÓDULO 01 — EXPLORE POR LUGARES
+        ======================================================== -->
+        <section class="module-section bg-white" id="lugares">
+            <div class="container">
+
+                <div class="module-header">
+                    <div>
+                        <span class="module-number">01 — EXPLORE POR LUGARES</span>
+                        <h2>Praias, lagoas, história e mirantes.</h2>
+                        <p>Filtre por tipo de destino e abra a ficha completa de cada lugar com dicas de horário e estrutura.</p>
+                    </div>
+
+                    <div class="filter-group" id="placesFilterGroup" role="group" aria-label="Filtrar lugares">
+                        <button type="button" class="filter-pill active" data-filter="todos">Todos</button>
+                        <button type="button" class="filter-pill" data-filter="praia">Praias</button>
+                        <button type="button" class="filter-pill" data-filter="lagoa">Lagoas</button>
+                        <button type="button" class="filter-pill" data-filter="historico">Históricos</button>
+                        <button type="button" class="filter-pill" data-filter="mirante">Mirantes</button>
+                    </div>
+                </div>
+
+                <!-- Grid dinâmico preenchido pelo explore.js -->
+                <div class="row g-4" id="placesGrid"></div>
+
+                <div class="empty-state d-none" id="placesEmpty">
+                    <i class="fa-regular fa-compass"></i>
+                    <h4>Nenhum destino encontrado</h4>
+                    <p>Tente limpar a busca ou selecionar outra categoria acima.</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- =======================================================
+             MÓDULO 02 — EXPERIÊNCIAS IMPERDÍVEIS
+        ======================================================== -->
+        <section class="module-section bg-light-sand" id="experiencias">
+            <div class="container">
+
+                <div class="module-header">
+                    <div>
+                        <span class="module-number">02 — EXPERIÊNCIAS IMPERDÍVEIS</span>
+                        <h2>Vivências que marcam a viagem.</h2>
+                        <p>Filtre por estilo de atividade e salve seus passeios favoritos diretamente no seu roteiro personalizado.</p>
+                    </div>
+
+                    <div class="filter-group" id="expFilterGroup" role="group" aria-label="Filtrar experiências">
+                        <button type="button" class="filter-pill active" data-exp-filter="todas">Todas</button>
+                        <button type="button" class="filter-pill" data-exp-filter="mar">No Mar</button>
+                        <button type="button" class="filter-pill" data-exp-filter="aventura">Aventura</button>
+                        <button type="button" class="filter-pill" data-exp-filter="contemplacao">Contemplação</button>
+                    </div>
+                </div>
+
+                <!-- Grid dinâmico preenchido pelo explore.js -->
+                <div class="row g-4" id="experiencesGrid"></div>
+
+            </div>
+        </section>
+
+
+        <!-- =======================================================
+             MÓDULO 03 — CULTURA E GASTRONOMIA
+        ======================================================== -->
+        <section class="module-section bg-white" id="cultura">
+            <div class="container">
+
+                <div class="module-header">
+                    <div>
+                        <span class="module-number">03 — CULTURA E GASTRONOMIA</span>
+                        <h2>Sabores, raízes e arte alagoana.</h2>
+                        <p>Conheça os pratos icônicos, polos gastronômicos, o bordado filé e as manifestações culturais de Maceió.</p>
+                    </div>
+
+                    <div class="filter-group" id="cultureTabs" role="tablist">
+                        <button type="button" class="filter-pill active" data-culture-tab="gastronomia">Pratos Típicos</button>
+                        <button type="button" class="filter-pill" data-culture-tab="restaurantes">Onde Comer</button>
+                        <button type="button" class="filter-pill" data-culture-tab="artesanato">Artesanato & Cultura</button>
+                    </div>
+                </div>
+
+                <!-- Conteúdo dinâmico das abas culturais -->
+                <div id="cultureContent"></div>
+
+            </div>
+        </section>
+
+
+        <!-- =======================================================
+             MÓDULO 04 — ROTEIROS TURÍSTICOS
+        ======================================================== -->
+        <section class="module-section bg-light-sand" id="roteiros">
+            <div class="container">
+
+                <div class="module-header">
+                    <div>
+                        <span class="module-number">04 — ROTEIROS TURÍSTICOS</span>
+                        <h2>Sugestões sob medida para sua viagem.</h2>
+                        <p>Combine a duração da sua estadia com o seu estilo de viagem e visualize o cronograma dia a dia.</p>
+                    </div>
+                </div>
+
+                <!-- Controles de Duração e Perfil -->
+                <div class="itinerary-controls">
+                    <div class="control-block">
+                        <span class="control-label">DURAÇÃO DA VIAGEM</span>
+                        <div class="btn-group-custom" id="durationSelector">
+                            <button type="button" class="duration-btn active" data-days="1">1 Dia</button>
+                            <button type="button" class="duration-btn" data-days="3">3 Dias</button>
+                            <button type="button" class="duration-btn" data-days="5">5 Dias</button>
+                            <button type="button" class="duration-btn" data-days="7">7 Dias</button>
+                        </div>
+                    </div>
+
+                    <div class="control-block">
+                        <span class="control-label">ESTILO DO VIAJANTE</span>
+                        <div class="btn-group-custom" id="profileSelector">
+                            <button type="button" class="profile-btn active" data-profile="casal">
+                                <i class="fa-solid fa-heart"></i> Casal
+                            </button>
+                            <button type="button" class="profile-btn" data-profile="familia">
+                                <i class="fa-solid fa-people-roof"></i> Família
+                            </button>
+                            <button type="button" class="profile-btn" data-profile="aventureiro">
+                                <i class="fa-solid fa-person-hiking"></i> Aventureiro
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Painel Dinâmico do Roteiro -->
+                <div class="itinerary-board" id="itineraryBoard"></div>
+
+            </div>
+        </section>
+
+
+        <!-- =======================================================
+             MÓDULO 05 — MAPA TURÍSTICO INTERATIVO
+        ======================================================== -->
+        <section class="module-section bg-white" id="mapa">
+            <div class="container">
+
+                <div class="module-header">
+                    <div>
+                        <span class="module-number">05 — MAPA TURÍSTICO INTERATIVO</span>
+                        <h2>Explore Maceió ponto a ponto.</h2>
+                        <p>Escolha uma categoria para ver os locais em destaque e selecione um deles para localizar no Google Maps.</p>
+                    </div>
+
+                    <div class="filter-group" id="mapFilterGroup">
+                        <button type="button" class="filter-pill active" data-map-cat="todos">Mapa</button>
+                        <button type="button" class="filter-pill" data-map-cat="praia">Praias</button>
+                        <button type="button" class="filter-pill" data-map-cat="restaurante">Restaurantes</button>
+                        <button type="button" class="filter-pill" data-map-cat="hospedagem">Hospedagens</button>
+                    </div>
+                </div>
+
+                <div class="map-workspace">
+                    <div class="row g-0">
+
+                        <!-- Lista Lateral Sincronizada -->
+                        <div class="col-lg-4 map-sidebar" id="mapLocationsSidebar">
+                            <div class="map-sidebar-header">
+                                <span>PONTOS EM DESTAQUE</span>
+                                <small id="mapPointsCount">9 locais</small>
+                            </div>
+                            <div class="map-locations-list" id="mapLocationsList"></div>
+                        </div>
+
+                        <!-- Mapa interativo + Card de Detalhe -->
+                        <div class="col-lg-8 map-canvas-wrapper" id="mapCanvasWrapper">
+                            <div class="stylized-map" id="stylizedMap" role="region" aria-label="Mapa turístico interativo de Maceió">
+                                <iframe
+                                    id="googleMapFrame"
+                                    class="map-canvas"
+                                    title="Mapa do Google Maps de Maceió, Alagoas"
+                                    src="https://www.google.com/maps?q=Macei%C3%B3%2C%20Alagoas%2C%20Brasil&amp;output=embed"
+                                    loading="lazy"
+                                    referrerpolicy="no-referrer-when-downgrade"
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+
+                            <!-- Painel inferior do ponto selecionado -->
+                            <div class="map-active-card" id="mapActiveCard" hidden></div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row gy-5">
+
+                <div class="col-lg-4">
+                    <a href="index.html" class="brand-logo footer-logo">
+                        MACEIÓ<span>.</span>
+                        <small>PORTAL TURÍSTICO</small>
+                    </a>
+                    <p class="footer-description">
+                        Seu guia completo para explorar as praias, experiências,
+                        gastronomia e roteiros inesquecíveis de Maceió, Alagoas.
+                    </p>
+                </div>
+
+                <div class="col-lg-2 col-6">
+                    <h4>MÓDULOS</h4>
+                    <ul class="footer-links">
+                        <li><a href="#lugares">Explore por Lugares</a></li>
+                        <li><a href="#experiencias">Experiências</a></li>
+                        <li><a href="#cultura">Cultura e Gastronomia</a></li>
+                        <li><a href="#roteiros">Roteiros Turísticos</a></li>
+                        <li><a href="#mapa">Mapa Interativo</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-6">
+                    <h4>PORTAL</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Página Inicial</a></li>
+                        <li><a href="index.html#praias">Praias em Destaque</a></li>
+                        <li><a href="index.html#hospedagem">Onde se Hospedar</a></li>
+                        <li><a href="index.html#galeria">Galeria de Fotos</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3">
+                    <h4>PLANEJAMENTO</h4>
+                    <p class="footer-social-text">
+                        Salve lugares e passeios no seu roteiro pessoal enquanto navega pela página.
+                    </p>
+                    <button type="button" class="btn-footer-roteiro" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRoteiro">
+                        <i class="fa-solid fa-bookmark"></i> Abrir Meu Roteiro
+                    </button>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="currentYear">2026</span> Portal Turístico de Maceió. Todos os direitos reservados.</p>
+                <a href="#topo">Voltar ao topo <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- MODAL DE DETALHES DO LUGAR / EXPERIÊNCIA -->
+    <div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="detailModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content custom-modal">
+                <div class="modal-hero-img" id="modalHeroImg">
+                    <button type="button" class="modal-close-btn" data-bs-dismiss="modal" aria-label="Fechar">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <span class="modal-badge" id="modalCategoryBadge">PRAIA</span>
+                </div>
+                <div class="modal-body p-4 p-md-5">
+                    <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-3">
+                        <div>
+                            <small class="text-uppercase fw-bold text-primary-custom" id="modalSubtitle">LITORAL DE MACEIÓ</small>
+                            <h3 class="modal-title-custom" id="detailModalTitle">Título do Destino</h3>
+                        </div>
+                        <span class="modal-rating" id="modalRating"><i class="fa-solid fa-star"></i> 4.9</span>
+                    </div>
+
+                    <p class="modal-description" id="modalDescription"></p>
+
+                    <div class="row g-3 my-4" id="modalSpecsGrid"></div>
+
+                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 pt-3 border-top">
+                        <a href="#mapa" class="section-link" id="modalMapJumpBtn" data-bs-dismiss="modal">
+                            <i class="fa-solid fa-location-dot"></i> Ver localização no mapa
+                        </a>
+
+                        <button type="button" class="btn-primary-custom border-0" id="modalSaveBtn">
+                            <i class="fa-solid fa-bookmark"></i> Adicionar ao Meu Roteiro
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- OFFCANVAS: MEU ROTEIRO PERSONALIZADO -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRoteiro" aria-labelledby="offcanvasRoteiroLabel">
+        <div class="offcanvas-header border-bottom">
+            <div>
+                <span class="section-eyebrow">PLANEJADOR PESSOAL</span>
+                <h5 class="offcanvas-title font-title" id="offcanvasRoteiroLabel">Meu Roteiro em Maceió</h5>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Fechar"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+            <p class="small text-muted mb-3">
+                Adicione praias, experiências e restaurantes enquanto explora a página para montar sua lista personalizada.
+            </p>
+
+            <div id="savedItemsList" class="flex-grow-1"></div>
+
+            <div class="pt-3 border-top mt-3 d-flex justify-content-between gap-2">
+                <button type="button" class="btn btn-outline-secondary btn-sm" id="clearSavedListBtn">
+                    Limpar lista
+                </button>
+                <button type="button" class="btn-primary-custom border-0 py-2 px-3" id="copySavedListBtn">
+                    <i class="fa-regular fa-copy"></i> Copiar Roteiro
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- BOTÃO VOLTAR AO TOPO -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JS exclusivo da página Explore -->
+    <script src="js/explore.js"></script>
+    <script src="js/mapa.js"></script>
+
+</body>
+</html>
